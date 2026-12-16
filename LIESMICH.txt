@@ -1,0 +1,21 @@
+Kennt man sich? - Website zum Selbst-Hosten
+
+So geht's:
+1. Den kompletten Inhalt dieses Ordners (index.html, alle .json-Dateien,
+   three.min.js und den Ordner img) per FTP oder im Dateimanager deines
+   Hosters in das Verzeichnis deiner Domain hochladen, z. B. ins
+   Hauptverzeichnis oder in einen Unterordner wie /kennt-man-sich/.
+2. Fertig. Es braucht keine Datenbank, kein PHP und keinen Build-Schritt.
+
+Wichtig:
+- Die Seite muss über einen Webserver laufen (https://...). Per Doppelklick
+  auf index.html lädt der Browser die .json-Dateien nicht.
+- Die Bilder stehen unter freien Lizenzen (Wikimedia Commons). Der
+  Bildnachweis steht unten auf der Seite und muss drinbleiben.
+- Schriften kommen von Google Fonts. Wer das aus Datenschutzgründen nicht
+  will, kann die Zeile mit fonts.googleapis.com in index.html entfernen;
+  dann nimmt der Browser Ersatzschriften.
+
+Zum Testen vorher auf dem eigenen Rechner (im entpackten Ordner):
+  python3 -m http.server 8000
+und dann http://localhost:8000 im Browser öffnen.
